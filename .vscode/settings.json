@@ -1,0 +1,22 @@
+{
+    "java.configuration.updateBuildConfiguration": "automatic",
+    
+    // inspired by todo-list-example project:
+    "java.test.config": [
+        {
+            "name": "coreTesting",
+            "vmArgs": []
+        },
+        {
+            "name": "fxuiTesting",
+            "vmArgs": ["--add-opens", "movielibrary.ui/movielibrary.ui=ALL-UNNAMED", "--add-exports", "javafx.graphics/com.sun.javafx.application=ALL-UNNAMED"]
+        }
+    ],
+    "java.test.defaultConfig": "fxuiTesting",
+
+    // Editor settings
+    "editor.tabSize": 2,
+		"editor.insertSpaces": true,
+        "editor.guides.indentation": true,
+        "editor.detectIndentation": false
+}
